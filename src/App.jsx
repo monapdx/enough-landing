@@ -2,11 +2,7 @@ import { useId, useState } from 'react'
 import aisleImg from './assets/womensaisle.png'
 import ashlyImg from './assets/ashly.png'
 import WaitlistForm from './WaitlistForm.jsx'
-import {
-  CONTACT_MAILTO,
-  privacyHref,
-  TALLY_EXPERIENCE_URL,
-} from './siteUrls.js'
+import { CONTACT_MAILTO, privacyHref } from './siteUrls.js'
 import './App.css'
 
 function App() {
@@ -213,43 +209,17 @@ function App() {
               or worrying about whether someone will touch her face.
             </p>
             <p>
-              I want Enough to replace that isolation with evidence—real
-              anonymous numbers and experiences from women who understand.
+              I want Enough to replace that isolation with something tangible:
+              a product on the shelf that says plainly that we exist.
             </p>
             <p>
-              You will never need to publish your name, photograph or face.
-              Anonymous experiences will be displayed only with explicit
-              permission, and email addresses will remain separate from survey
-              responses.
+              Every woman who joins the waitlist makes that demand more visible
+              and helps show that this audience has been here all along.
             </p>
             <p>
               You don’t have to make yourself visible to find out that you were
               never alone.
             </p>
-
-            <aside className="survey-invite" aria-labelledby="survey-invite-heading">
-              <h3 id="survey-invite-heading" className="survey-invite__heading">
-                Add your experience
-              </h3>
-              <p className="survey-invite__body">
-                Help make the invisible visible. Answer any questions you want
-                and skip anything you don’t. The survey asks for no name or email
-                address, and your responses are not connected to the Enough
-                waitlist.
-              </p>
-              <a
-                className="hero__cta survey-invite__cta"
-                href={TALLY_EXPERIENCE_URL}
-                target="_blank"
-                rel="noopener noreferrer"
-              >
-                Share my experience anonymously
-              </a>
-              <p className="survey-invite__reassurance">
-                About 3 minutes · Every question is optional · No name or email
-                requested
-              </p>
-            </aside>
           </div>
         </section>
 
@@ -285,14 +255,6 @@ function App() {
           </a>
           <a className="site-footer__link" href={CONTACT_MAILTO}>
             Contact
-          </a>
-          <a
-            className="site-footer__link"
-            href={TALLY_EXPERIENCE_URL}
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            Take the anonymous facial-hair survey
           </a>
         </nav>
         <p className="site-footer__copyright">© 2026 Enough.</p>

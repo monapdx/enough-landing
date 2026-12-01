@@ -236,42 +236,6 @@
   margin-top: 2.5rem;
 }
 
-.survey-invite {
-  margin-top: 3rem;
-  padding: 2.25rem 0 0;
-  border-top: 3px solid #5d55d9;
-}
-
-.survey-invite__heading {
-  margin: 0 0 1rem;
-  font-family: 'Thasadith', sans-serif;
-  font-weight: 700;
-  font-size: 1.75rem;
-  line-height: 1.3;
-  color: var(--hero-text);
-}
-
-.survey-invite__body {
-  margin: 0 0 1.75rem;
-  font-size: 1.25rem;
-  line-height: 1.65;
-  color: var(--hero-text);
-}
-
-.survey-invite__cta {
-  margin-top: 0;
-  max-width: 100%;
-  box-sizing: border-box;
-  text-align: center;
-}
-
-.survey-invite__reassurance {
-  margin: 1rem 0 0;
-  font-size: 1rem;
-  line-height: 1.5;
-  color: var(--hero-text);
-}
-
 .site-footer {
   padding: 3rem 1.75rem 3.5rem;
   background: var(--hero-bg);
@@ -462,6 +426,28 @@
   margin: 0.5rem 0 0;
   font-size: 1.25rem;
   line-height: 1.6;
+}
+
+.waitlist__survey {
+  margin: 0;
+  max-width: 28rem;
+  font-size: 1rem;
+  line-height: 1.55;
+}
+
+.waitlist__survey a {
+  color: var(--hero-text);
+  text-decoration: underline;
+  text-underline-offset: 0.2em;
+}
+
+.waitlist__survey a:hover {
+  color: #5d55d9;
+}
+
+.waitlist__survey a:focus-visible {
+  outline: 2px solid #5d55d9;
+  outline-offset: 3px;
 }
 
 .waitlist__reset {
@@ -723,16 +709,4 @@
     row-gap: 1.5rem;
   }
 
-  .survey-invite__cta {
-    width: 100%;
-    min-width: 0;
-  }
-
-  .survey-invite__heading {
-    font-size: 1.5rem;
-  }
-
-  .survey-invite__body {
-    font-size: 1.125rem;
-  }
 }

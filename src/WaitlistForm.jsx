@@ -1,5 +1,5 @@
 import { useEffect, useId, useRef, useState } from 'react'
-import { privacyHref } from './siteUrls.js'
+import { privacyHref, TALLY_EXPERIENCE_URL } from './siteUrls.js'
 
 const WAITLIST_ENDPOINT =
   'https://script.google.com/macros/s/AKfycbzoPZUgnQIKsABIbBOR2wpduNtvrqCX6oMjbYgHuhg13jmU2pOB2QD9NhPhyfov27I/exec'
@@ -123,6 +123,18 @@ function WaitlistForm({
             Thank you. I’ll send honest updates as Enough develops.
           </p>
         </div>
+
+        <p className="waitlist__survey">
+          If you’d like, you can also{' '}
+          <a
+            href={TALLY_EXPERIENCE_URL}
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            share your facial-hair experience anonymously
+          </a>
+          .
+        </p>
 
         <button
           type="button"
